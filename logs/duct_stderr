@@ -1,0 +1,33 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:30:47,249 [    INFO] Validating 6 files
+2026-12-24 14:30:54,381 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:54,463 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:54,616 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:54,679 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:54,716 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:54,908 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:55,394 [    INFO] [1/6] sub-mouse1/sub-mouse1_desc-test_ophys.nwb: OK
+2026-12-24 14:30:55,532 [    INFO] [2/6] sub-mouse1/sub-mouse1_desc-train_ophys.nwb: OK
+2026-12-24 14:30:55,580 [    INFO] [3/6] sub-mouse2/sub-mouse2_desc-test_ophys.nwb: OK
+2026-12-24 14:30:55,673 [    INFO] [4/6] sub-mouse1/sub-mouse1_desc-val_ophys.nwb: OK
+2026-12-24 14:30:55,833 [    INFO] [5/6] sub-mouse2/sub-mouse2_desc-train_ophys.nwb: OK
+2026-12-24 14:30:56,110 [    INFO] [6/6] sub-mouse2/sub-mouse2_desc-val_ophys.nwb: OK
+2026-12-24 14:30:57,147 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 6
+By severity:
+  INFO: 6
+By validator:
+  dandi: 6
+By standard:
+  DANDI-LAYOUT: 6
+2026-12-24 14:30:57,147 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.30.45Z-4318.log
+2026-12-24 14:30:57,934 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.30.57Z-7083.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
